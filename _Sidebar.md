@@ -1,3 +1,3 @@
-# Paragraph 1
-
-More text will come soon...
+**The list of media**
+* [Korrespondent](http://korrespondent.net/)
+* [Liga](http://www.liga.net/)
